@@ -214,5 +214,32 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "tw-journalist",
+    "platform": "web",
+    "profile": "台北的女性記者，38 歲，正在寫一篇「台灣傳產是不是快沒了」的報導，用 iPhone 在捷運上查資料，只讀繁體中文，不信沒有出處的數字。",
+    "goal": "找到一個能放進報導的關鍵數字，確認它算的範圍（傳產還是全產業）、出處機關與年份，並用網站的引用功能複製下來。最後報告請用繁體中文（台灣用語）寫。",
+    "locale": "zh-TW",
+    "geo": [25.033, 121.5654],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "light"}
+  },
+  {
+    "id": "tw-lukang",
+    "platform": "web",
+    "profile": "彰化鹿港的在地人，56 歲，女性，家附近的工廠一間間關掉，眼睛不太好，用舊的小 iPhone，看到太多字會直接放棄。",
+    "goal": "查出鹿港鎮現在還有幾家工廠、比以前少了多少，並找到附近一間認識的工廠是否還在名錄上。最後報告請用繁體中文（台灣用語）寫。",
+    "locale": "zh-TW",
+    "geo": [24.057, 120.434],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "tw-daughter",
+    "platform": "web",
+    "profile": "紡織工廠第二代的女兒，29 歲，晚上下班後用 Android 手機深色模式單手滑，想知道爸媽那一行是不是真的在萎縮，怕看到冷冰冰的結論。",
+    "goal": "找到紡織業的說明頁，弄懂這一行這些年發生什麼事、跟其他行業比起來怎樣，並判斷網站的說法是否公平。最後報告請用繁體中文（台灣用語）寫。",
+    "locale": "zh-TW",
+    "geo": [24.9936, 121.301],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
   }
 ]
